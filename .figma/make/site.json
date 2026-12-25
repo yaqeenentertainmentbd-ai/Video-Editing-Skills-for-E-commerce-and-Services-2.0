@@ -1,0 +1,10 @@
+{
+  "description": "Helps users organize and access attached content in one convenient place.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
